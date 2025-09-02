@@ -1,0 +1,18 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs/temp
+*.log
+mail.log
+tmp/
+cache/
+
+# Env/config overrides (if you add them later)
+.env
+*.local.php
+
+# Node/composer (if you add these later)
+node_modules/
+vendor/
