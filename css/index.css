@@ -1,0 +1,33 @@
+/* Basic Horizontal Navigation Bar */
+        .navbar-basic {
+            background-color: #333;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .navbar-basic ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar-basic li {
+            float: left;
+        }
+
+        .navbar-basic li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        .navbar-basic li a:hover {
+            background-color: #555;
+        }
+
+        .navbar-basic li a.active {
+            background-color: #04AA6D;
+        }

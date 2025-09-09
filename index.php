@@ -1,7 +1,11 @@
 <?php
 require_once __DIR__ . '/include/auth.php';
-migrate();
-require_auth();
+require_once __DIR__ . '/include/firebase-auth-helper.php';
+
+// No need for migrate()
+// Just enforce Firebase session-based auth
+firebase_require_auth();
+
 ?>
 <!DOCTYPE html>
 <html dir="ltr" lang="en-US">
@@ -17,6 +21,7 @@ require_auth();
     <link rel="stylesheet" href="css/animate.css" type="text/css" />
     <link rel="stylesheet" href="css/magnific-popup.css" type="text/css" />
     <link rel="stylesheet" href="css/custom.css" type="text/css" />
+    <link rel="stylesheet" href="css/index.css" type="text/css" />
     <style>
         /* Lightweight, standalone shop page without demo assets */
         .topbar{ background:#a3a5a7; color:#111; font-size:14px; }
@@ -67,6 +72,17 @@ require_auth();
                     <a class="button" href="logout.php">Logout</a>
                 </div>
             </div>
+        </div>
+        
+        <div class="navbar-basic">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Earn Points</a></li>
+                <li><a href="#">Redeem Offers</a></li>
+                <li><a href="#">My Vouchers</a></li>
+                <li><a href="#">History</a></li>
+                <li><a href="#">Profile</a></li>
+            </ul>
         </div>
 
         <!-- Hero -->
